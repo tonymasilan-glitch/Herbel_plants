@@ -1,0 +1,3 @@
+# Digital Archive of Indian Medicinal Plants
+# Zero third-party Python dependencies.
+# Requires Python 3.10+ (Standard Library only: http.server, sqlite3, json, urllib, pathlib, mimetypes, html, re, unittest).

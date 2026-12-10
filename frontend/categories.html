@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Categories — Digital Archive of Indian Medicinal Plants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="categories">
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">&#127807;</span>
+        <span>Indian Medicinal Plants Archive</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="plants.html" class="">Plants</a></li>
+          <li><a href="categories.html" class="active">Categories</a></li>
+          <li><a href="search.html" class="">Search</a></li>
+          <li><a href="user-guide.html" class="">User Guide</a></li>
+          <li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Therapeutic Organization</span>
+        <h1>Browse by Health Category</h1>
+        <p>Select a category below to filter medicinal plants associated with that health domain. Many plants belong to multiple categories through our relational database.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="category-grid" id="categoriesList">
+          <div class="loading-state">Loading health categories...</div>
+        </div>
+
+        <hr style="border:none; border-top:1px solid var(--color-border); margin: 2.75rem 0;">
+
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Filtered Results</span>
+            <h2 id="selectedCategoryTitle">Select a Category</h2>
+            <p id="selectedCategoryDesc">Click any category card above to view its medicinal plants.</p>
+          </div>
+          <button type="button" id="showAllCategoriesBtn" class="btn btn-outline btn-sm">Show All Plants</button>
+        </div>
+
+        <div class="card-grid" id="categoryPlantsGrid">
+          <div class="loading-state">Loading plants...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Digital Archive of Indian Medicinal Plants</h3>
+          <p>An open educational repository preserving authentic botanical profiles, regional Indian names, traditional applications, and safety precautions.</p>
+        </div>
+        <div>
+          <h4>Explore Archive</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plants.html">All Medicinal Plants</a></li>
+            <li><a href="categories.html">Health Categories</a></li>
+            <li><a href="search.html">Search Archive</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="user-guide.html">User Guide &amp; Safety</a></li>
+            <li><a href="contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Educational Resource — Not a substitute for professional medical advice.</span>
+        <span>Built with Pure Python, SQLite, HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/categories.js"></script>
+</body>
+</html>

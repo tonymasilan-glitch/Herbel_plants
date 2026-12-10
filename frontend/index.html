@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Archive of Indian Medicinal Plants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">&#127807;</span>
+        <span>Indian Medicinal Plants Archive</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="plants.html" class="">Plants</a></li>
+          <li><a href="categories.html" class="">Categories</a></li>
+          <li><a href="search.html" class="">Search</a></li>
+          <li><a href="user-guide.html" class="">User Guide</a></li>
+          <li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Botanical Heritage of India</span>
+          <h1>Digital Archive of Indian Medicinal Plants</h1>
+          <p>
+            Explore curated botanical profiles of India&rsquo;s traditional medicinal flora&mdash;combining
+            scientific classification, regional names, traditional Ayurvedic and Siddha applications,
+            modern research context, and essential safety precautions.
+          </p>
+          <form class="search-bar" id="heroSearchForm" action="search.html" method="GET" role="search">
+            <label for="heroSearchInput" class="sr-only">Search medicinal plants</label>
+            <input
+              type="search"
+              id="heroSearchInput"
+              name="q"
+              placeholder="Search by common, scientific, local name, or use (e.g., Tulsi, Haldi, cough)..."
+              autocomplete="off"
+            >
+            <button type="submit" class="btn btn-secondary">Search Archive</button>
+          </form>
+        </div>
+
+        <div class="hero-stats" aria-label="Archive highlights">
+          <div class="stat-item">
+            <span class="stat-value" id="statPlantCount">20</span>
+            <span class="stat-label">Documented Medicinal Plants</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statCategoryCount">7</span>
+            <span class="stat-label">Health &amp; Wellness Categories</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Educational &amp; Cited Profiles</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">SQLite</span>
+            <span class="stat-label">Live Relational Backend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Plants -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Specimens</span>
+            <h2>Featured Medicinal Plants</h2>
+            <p>Widely recognized Indian botanicals documented with scientific nomenclature, traditional context, and precautions.</p>
+          </div>
+          <a href="plants.html" class="btn btn-outline">Browse All Plants &rarr;</a>
+        </div>
+        <div class="card-grid" id="featuredPlantsGrid">
+          <div class="loading-state">Loading featured medicinal plants...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Explore by Health Focus</span>
+            <h2>Popular Categories</h2>
+            <p>Filter the botanical archive by traditional health-related applications and plant counts.</p>
+          </div>
+          <a href="categories.html" class="btn btn-primary">View All Categories &rarr;</a>
+        </div>
+        <div class="category-grid" id="homeCategoriesGrid">
+          <div class="loading-state">Loading categories...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Added Plants -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Latest Archive Entries</span>
+            <h2>Recently Added Plants</h2>
+            <p>Explore the newest botanical records preserved in our SQLite herbarium database.</p>
+          </div>
+          <a href="search.html" class="btn btn-outline">Search Full Archive</a>
+        </div>
+        <div class="card-grid" id="recentPlantsGrid">
+          <div class="loading-state">Loading recently added plants...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Archive -->
+    <section class="section section-sage">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">About the Project</span>
+            <h2>Preserving Traditional Knowledge Responsibly</h2>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="feature-box">
+            <h3>Authentic Classification</h3>
+            <p>Each entry links common English names, Latin binomial scientific names, and regional Indian names across Sanskrit, Hindi, Tamil, Telugu, and Malayalam.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Traditional vs. Modern Evidence</h3>
+            <p>The archive clearly distinguishes historical Ayurvedic, Siddha, and household uses from findings studied in contemporary pharmacology.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Safety First</h3>
+            <p>Every plant profile highlights known precautions, herb&ndash;drug interactions, and pregnancy warnings. Always consult a qualified healthcare professional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Digital Archive of Indian Medicinal Plants</h3>
+          <p>An open educational repository preserving authentic botanical profiles, regional Indian names, traditional applications, and safety precautions.</p>
+        </div>
+        <div>
+          <h4>Explore Archive</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plants.html">All Medicinal Plants</a></li>
+            <li><a href="categories.html">Health Categories</a></li>
+            <li><a href="search.html">Search Archive</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="user-guide.html">User Guide &amp; Safety</a></li>
+            <li><a href="contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Educational Resource — Not a substitute for professional medical advice.</span>
+        <span>Built with Pure Python, SQLite, HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/plants.js"></script>
+</body>
+</html>

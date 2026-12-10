@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicinal Plants Directory — Digital Archive</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="plants">
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">&#127807;</span>
+        <span>Indian Medicinal Plants Archive</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="plants.html" class="active">Plants</a></li>
+          <li><a href="categories.html" class="">Categories</a></li>
+          <li><a href="search.html" class="">Search</a></li>
+          <li><a href="user-guide.html" class="">User Guide</a></li>
+          <li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Complete Botanical Index</span>
+        <h1>Indian Medicinal Plants</h1>
+        <p>Browse all documented medicinal plants alphabetically. Select any plant card to view its full scientific profile, traditional uses, health benefits, and precautions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="plantsCountHeading">Loading Archive...</h2>
+            <p>Retrieved live from the SQLite database via Python backend API.</p>
+          </div>
+          <a href="search.html" class="btn btn-outline">Filter via Search</a>
+        </div>
+        <div class="card-grid" id="allPlantsGrid">
+          <div class="loading-state">Loading medicinal plants...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Digital Archive of Indian Medicinal Plants</h3>
+          <p>An open educational repository preserving authentic botanical profiles, regional Indian names, traditional applications, and safety precautions.</p>
+        </div>
+        <div>
+          <h4>Explore Archive</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plants.html">All Medicinal Plants</a></li>
+            <li><a href="categories.html">Health Categories</a></li>
+            <li><a href="search.html">Search Archive</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="user-guide.html">User Guide &amp; Safety</a></li>
+            <li><a href="contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Educational Resource — Not a substitute for professional medical advice.</span>
+        <span>Built with Pure Python, SQLite, HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/plants.js"></script>
+</body>
+</html>
